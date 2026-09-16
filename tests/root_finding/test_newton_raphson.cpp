@@ -1,7 +1,9 @@
-#include "catch2/catch_approx.hpp"
-#include <catch2/catch_test_macros.hpp>
-#include <mathbin/root_finding/newton_raphson.hpp>
 #include <cmath>
+
+#include <catch2/catch_approx.hpp>
+#include <catch2/catch_test_macros.hpp>
+
+#include <mathbin/root_finding/root_finding.hpp>
 
 using namespace mathbin::root_finding;
 
